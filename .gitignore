@@ -1,0 +1,24 @@
+# Proprietary binaries & firmware (NEVER commit)
+*.mbn
+*.elf
+*.bin
+*.fw
+*.zst
+*.ipsw
+*.img
+*.dmg
+*.iso
+
+# Machine-specific identities / secrets / raw dumps
+machine.env
+*.env
+.env*
+reports/win-raw/
+reports/linux-raw/
+*.log
+
+# Build / OS noise
+build/
+out/
+.DS_Store
+Thumbs.db
